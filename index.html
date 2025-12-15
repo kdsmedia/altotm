@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALTO™ - Generator Proyek</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- PrismJS for Syntax Highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-one-dark.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-kotlin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-java.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script> <!-- XML is part of markup -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-gradle.min.js"></script>
+    
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+            colors: {
+              ide: {
+                bg: '#1e1f22',       // Main Background (Sidebar/Toolbar)
+                editor: '#2b2d30',   // Editor Background
+                border: '#393b40',   // Borders
+                text: '#dfe1e5',     // Main Text
+                subtext: '#8c8c8c',  // Subtext
+                accent: '#3574f0',   // Blue Accent
+                selection: '#214283', // Selection
+                panel: '#2b2d30',    // Bottom Panel
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        @apply bg-gray-50 dark:bg-[#1e1f22] text-gray-900 dark:text-[#dfe1e5] transition-colors duration-300;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        @apply bg-transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        @apply bg-gray-300 dark:bg-[#393b40] border-[3px] border-solid border-transparent bg-clip-content rounded-full;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        @apply bg-gray-400 dark:bg-[#4e5157];
+      }
+      
+      /* Gutter Line Numbers */
+      .line-numbers {
+        counter-reset: line;
+      }
+      .line-numbers > div::before {
+        counter-increment: line;
+        content: counter(line);
+        @apply text-gray-400 dark:text-[#606366] text-right pr-4 select-none block;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "jszip": "https://esm.sh/jszip@^3.10.1",
+    "file-saver": "https://esm.sh/file-saver@^2.0.5",
+    "firebase/": "https://esm.sh/firebase@^12.6.0/"
+  }
+}
+</script>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyAQFsFnz69VfZqD3NP1umgTg45hYLRMS1w",
+    authDomain: "laci-222f3.firebaseapp.com",
+    projectId: "laci-222f3",
+    storageBucket: "laci-222f3.firebasestorage.app",
+    messagingSenderId: "827067069702",
+    appId: "1:827067069702:web:c47f107a4db1dd22af1a87",
+    measurementId: "G-2PK6YWR4HV"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</head>
+  <body class="bg-gray-50 dark:bg-[#1e1f22] text-gray-900 dark:text-[#dfe1e5] transition-colors duration-300 overflow-hidden">
+    <div id="root"></div>
+  </body>
+</html>
